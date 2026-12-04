@@ -1,0 +1,13 @@
+[package]
+name = "pet-pals"
+version = "0.2.0"
+edition = "2024"
+description = "Pet Pals as a DadTainment game module: look after adorable animals together"
+license = "Apache-2.0"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+# The SDK from the DadTainment checkout beside this one (see README).
+dadtainment-sdk = { path = "../../../dadtainment/crates/dadtainment-sdk" }

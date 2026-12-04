@@ -1,0 +1,6 @@
+# Slipstream's spoken lines (lib.rs), for DadTainment's tools/tts.
+# At most one every 20 s, never the same twice in a race. All in the bright voice.
+bright|Lights out!
+bright|Great overtake!
+bright|Final lap!
+bright|What a race!

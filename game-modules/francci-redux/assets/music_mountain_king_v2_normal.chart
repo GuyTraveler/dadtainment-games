@@ -1,0 +1,205 @@
+francci-chart 2
+level normal
+bpm 85.37
+duration 154.09
+catch tap 6005 R 112 7
+catch tap 20096 L -121 -9
+catch tap 22859 R 119 -47
+catch tap 25664 L -118 -51
+catch tap 27072 R 98 -65
+catch tap 28459 L -115 5
+catch hold 31275 R 106 -47 1054
+catch tap 34133 L -110 -16
+catch tap 36949 R 134 12
+catch tap 39723 L -112 8
+catch tap 41088 R 107 -47
+catch hold 42443 L -108 -50 1054
+catch tap 45259 R 96 -48
+catch tap 46645 L -93 -60
+catch tap 48032 R 118 -44
+catch tap 50859 L -122 -19
+catch hold 53707 R 124 -38 1054
+catch hold 56544 L -102 -53 1054
+catch hold 64896 R 127 28 1054
+catch tap 67712 L -124 3
+catch tap 70517 R 128 34
+catch hold 71947 L -112 58 1054
+catch tap 74603 R 122 7
+catch swipe 75947 L -121 31 in 45 527
+catch tap 77344 R 113 49
+catch swipe 78805 L -84 76 in 45 527
+catch tap 80181 R 78 71
+catch tap 81589 L -110 35
+catch tap 83008 R 119 44
+catch tap 84384 L -112 28
+catch tap 85739 R 128 2
+catch tap 87200 L -112 16
+catch tap 90091 R 108 57
+catch tap 91477 L -118 49
+catch tap 94336 R 107 52
+catch swipe 95680 L -72 26 out 45 527
+catch tap 97109 R 91 54
+catch tap 98517 L -101 72
+catch tap 100544 R 45 76
+catch double 101248 79 70
+catch tap 101984 L -58 81
+catch tap 102709 R 22 91
+catch tap 103499 L -40 79
+catch tap 104267 R 25 92
+catch tap 105003 L -10 72
+catch tap 105717 R 47 96
+catch tap 106421 L -39 75
+catch double 107115 3 94
+catch tap 108533 R 5 89
+catch tap 109195 L -36 80
+catch tap 109888 R 16 94
+catch tap 110603 L -18 84
+catch tap 111317 R 12 79
+catch tap 112032 L -27 100
+catch tap 112725 R 4 92
+catch tap 113429 L -18 76
+catch tap 114101 R 18 73
+catch tap 114827 L -34 80
+catch tap 115509 R 3 93
+catch swipe 116245 L -37 45 out 45 527
+catch tap 117003 R 31 76
+catch tap 117685 L -32 91
+catch double 118347 34 93
+catch tap 119072 R 20 76
+catch tap 119819 L -22 89
+catch tap 120523 R 32 93
+catch tap 121259 L -33 77
+catch tap 121973 R 23 88
+catch tap 122709 L -19 95
+catch tap 123424 R 14 80
+catch double 124096 42 98
+catch tap 125525 L -42 80
+catch tap 126229 R 22 77
+catch swipe 126933 L -10 75 in 45 527
+catch tap 127659 R 10 75
+catch swipe 128384 L -20 43 out 45 527
+catch tap 129088 R 11 91
+catch double 129792 11 71
+catch tap 130485 L -23 87
+catch tap 131200 R 7 93
+catch tap 131904 L -9 77
+catch tap 132640 R 10 83
+catch tap 133312 L -22 87
+catch swipe 133973 R 7 83 in 45 527
+catch double 135424 8 79
+catch tap 136117 L -63 72
+catch tap 136864 R 68 85
+catch tap 138347 L -59 79
+catch tap 139083 R 51 95
+catch tap 139733 L -68 68
+catch tap 140427 R 53 92
+catch tap 141131 L -68 87
+catch swipe 142539 R 84 70 in 45 527
+catch tap 143211 L -14 76
+catch double 143893 69 77
+catch swipe 145248 R 22 43 out 45 527
+catch tap 145888 L -7 95
+catch hold 146603 R 9 86 1054
+catch burst 148590 152590
+slash arrow 6005 R 4 1
+slash arrow 20096 L 6 0
+slash arrow 22859 R 0 1
+slash arrow 25664 L 6 0
+slash arrow 27072 R 2 1
+slash arrow 28459 L 4 0
+slash circle 31275 R 1406
+slash arrow 34133 L 4 0
+slash arrow 36949 R 4 1
+slash arrow 39723 L 6 0
+slash arrow 41088 R 2 1
+slash circle 42443 L 1406
+slash arrow 45259 R 0 1
+slash arrow 46645 L 4 0
+slash arrow 48032 R 2 1
+slash arrow 50859 L 4 0
+slash circle 53707 R 1406
+slash circle 56544 L 1406
+slash circle 64896 R 1406
+slash arrow 67712 L 0 0
+slash arrow 70517 R 4 1
+slash arrow 71947 L 6 0
+slash arrow 74603 R 2 1
+slash arrow 75947 L 6 0
+slash arrow 77344 R 0 1
+slash arrow 78805 L 0 0
+slash arrow 80181 R 2 1
+slash arrow 81589 L 4 0
+slash arrow 83008 R 0 1
+slash arrow 84384 L 6 0
+slash arrow 85739 R 4 1
+slash arrow 87200 L 6 0
+slash arrow 90091 R 4 1
+slash arrow 91477 L 6 0
+slash arrow 94336 R 0 1
+slash arrow 95680 L 4 0
+slash arrow 97109 R 2 1
+slash arrow 98517 L 4 0
+slash arrow 100544 R 4 1
+slash arrow 101248 L 0 0
+slash lean 101951 R
+slash arrow 102709 R 2 1
+slash arrow 103499 L 0 0
+slash arrow 104267 R 0 1
+slash arrow 105003 L 0 0
+slash arrow 105717 R 0 1
+slash arrow 106421 L 0 0
+slash arrow 107115 R 0 1
+slash arrow 108533 L 0 0
+slash arrow 109195 R 0 1
+slash arrow 109888 L 4 0
+slash arrow 110603 R 4 1
+slash arrow 111317 L 0 0
+slash arrow 112032 R 4 1
+slash arrow 112725 L 6 0
+slash arrow 113429 R 0 1
+slash arrow 114101 L 0 0
+slash arrow 114827 R 0 1
+slash arrow 115509 L 0 0
+slash arrow 116245 R 2 1
+slash arrow 117003 L 0 0
+slash arrow 117685 R 0 1
+slash arrow 118347 L 0 0
+slash arrow 119072 R 2 1
+slash arrow 119819 L 6 0
+slash arrow 120523 R 0 1
+slash arrow 121259 L 0 0
+slash arrow 121973 R 2 1
+slash arrow 122709 L 0 0
+slash arrow 123424 R 0 1
+slash arrow 124096 L 6 0
+slash tunnel 124858 L 5623
+slash arrow 125525 R 2 1
+slash arrow 126229 L 0 0
+slash arrow 126933 R 0 1
+slash arrow 127659 L 0 0
+slash arrow 128384 R 2 1
+slash arrow 129088 L 4 0
+slash arrow 129792 R 0 1
+slash arrow 130485 L 0 0
+slash arrow 131200 R 0 1
+slash arrow 131904 L 0 0
+slash arrow 132640 R 4 1
+slash arrow 133312 L 4 0
+slash arrow 133973 R 0 1
+slash arrow 135424 L 0 0
+slash arrow 136117 R 2 1
+slash arrow 136864 L 4 0
+slash arrow 138347 R 0 1
+slash arrow 139083 L 0 0
+slash arrow 139733 R 4 1
+slash arrow 140427 L 6 0
+slash arrow 141131 R 0 1
+slash arrow 142539 L 0 0
+slash arrow 143211 R 0 1
+slash arrow 143893 L 0 0
+slash arrow 145248 R 0 1
+slash arrow 145888 L 4 0
+slash circle 146603 R 1406
+slash arrow 148779 L 0 0
+slash arrow 149525 R 4 1
+slash arrow 150208 L 6 0

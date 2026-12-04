@@ -1,0 +1,34 @@
+# Holiday Cheer's spoken lines (lib.rs spoken()), for DadTainment's tools/tts.
+# One per row: the guide's voice, or bright|text for the brighter one.
+Throw snowballs! Turn to aim, and squat to duck!
+Turn your body to steer. Crouch down to go faster!
+Let's decorate the tree! Hold your hand over the box to pick something up.
+Let's build a snowman! Move your hands to roll the snow.
+Scoop up some snow to make snowballs!
+Hang the fairy lights!
+Now the shiny baubles!
+Tinsel, candy canes and bells!
+The tree is starting to glow!
+So shiny!
+What a beautiful tree!
+Hands up together to put the star on top!
+Roll a big snowball!
+Roll another snowball!
+Scoop it up on top!
+Now a small one for the head!
+Reach to the sparkle for a face!
+Reach to the sparkle for buttons!
+Give your snowman a big hug!
+Arms out wide for stick arms!
+Reach up to the sparkle for a hat!
+Hands up high to wake them up!
+bright|Great throw!
+bright|What a dodge!
+bright|Ha ha, a snow hat!
+bright|A present!
+bright|Hooray! The tree is lit!
+bright|Hooray! They're alive!
+bright|Snow champions!
+bright|What a ride!
+bright|What a beautiful tree!
+bright|Hello, snowmen!

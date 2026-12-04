@@ -1,0 +1,13 @@
+# Lost Temple's spoken lines (reveal.rs all_spoken), for DadTainment's tools/tts.
+The Parrot Stone awakens
+The mural tells its story
+It shows the way on
+A secret cache of relics
+A secret passage opens
+The way to the treasure opens
+The seal opens
+The Jade Jaguar awakens
+The Fox Stone awakens
+The Golden Scarab awakens
+The Owl Stone awakens
+The Crystal Lotus awakens

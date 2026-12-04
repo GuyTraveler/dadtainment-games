@@ -1,0 +1,39 @@
+DadTainment Games
+Copyright 2026 The DadTainment Authors
+
+This product is licensed under the Apache License, Version 2.0 (see
+LICENSE). It includes or is derived from the third-party components below.
+THIRD_PARTY.md lists every component with its source and licence.
+
+-------------------------------------------------------------------------
+Barlow Condensed font (rendered to glyph images)
+Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)
+Licensed under the SIL Open Font License, Version 1.1
+(game-modules/bot-arena/assets/BARLOW-OFL.txt).
+The glyph images game-modules/bot-arena/assets/gb*.png and gm*.png were rendered from
+it by tools/assetgen/src/bin/barlow_glyphs.rs.
+
+-------------------------------------------------------------------------
+Kokoro-82M text-to-speech model (used at build time only)
+Licensed under the Apache License, Version 2.0.
+The spoken clips under game-modules/*/assets/say/ were generated with it
+(its int8 ONNX export by kokoro-onnx, MIT) and misaki's English lexicons
+(Apache-2.0), by the engine's tools/tts (Rust); clips made before
+2026-12-02 came from an earlier tool using the same model and lexicons.
+The model is not distributed.
+
+-------------------------------------------------------------------------
+Music recordings in game-modules/francci-redux/assets/music_*.ogg
+Public-domain recordings from Wikimedia Commons, excerpted and
+loudness-matched; sources and performers are credited in
+game-modules/francci-redux/assets/MUSIC-CREDITS.txt.
+
+-------------------------------------------------------------------------
+Textures in game-modules/racing/assets/tex/
+From Poly Haven (https://polyhaven.com), dedicated to the public domain
+under CC0 1.0; credited as a courtesy. Sources in
+game-modules/racing/assets/tex/SOURCES.txt.
+
+-------------------------------------------------------------------------
+Rust crates are fetched at build time and are not part of this source
+tree. Their licences are summarised in THIRD_PARTY.md.

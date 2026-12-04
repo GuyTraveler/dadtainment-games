@@ -1,0 +1,20 @@
+[package]
+name = "francci-redux"
+version = "0.1.0"
+edition = "2024"
+description = "Francci Redux as a DadTainment game module: dance to the music on a 3D stage"
+license = "Apache-2.0"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+# The SDK from the DadTainment checkout beside this one (see README).
+dadtainment-sdk = { path = "../../../dadtainment/crates/dadtainment-sdk" }
+# Charts only: parsing (decoding stays in the core).
+dadtainment-chart = { path = "../../../dadtainment/crates/dadtainment-chart", default-features = false }
+
+[dev-dependencies]
+# Tests check the game's WGSL against the engine's API stub, as the engine
+# does before drawing (dadtainment src/scene3d/material.rs).
+naga = { version = "23", features = ["wgsl-in"] }

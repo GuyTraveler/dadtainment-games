@@ -1,0 +1,9 @@
+{
+  "id": "kitchen",
+  "title": "Kitchen Crew",
+  "subtitle": "1-2 players  -  chop, cook, bake and grill a meal together",
+  "version": "0.3.0",
+  "protocol": 1,
+  "max_players": 2,
+  "zones": true
+}

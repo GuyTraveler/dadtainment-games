@@ -1,0 +1,9 @@
+{
+  "id": "mech-city",
+  "title": "Mech City",
+  "subtitle": "1-2 players  -  giant mechs knock down and rebuild",
+  "version": "0.1.0",
+  "protocol": 1,
+  "max_players": 2,
+  "zones": true
+}

@@ -1,0 +1,10 @@
+{
+  "id": "climb",
+  "crate": "climb",
+  "title": "Peak Pursuit",
+  "subtitle": "1-2 players  -  read the rock, reach, climb to the top",
+  "version": "0.1.0",
+  "protocol": 1,
+  "max_players": 2,
+  "zones": true
+}

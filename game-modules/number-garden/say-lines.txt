@@ -1,0 +1,637 @@
+# Sprout Quest's spoken lines (talk.rs all_lines), for DadTainment's tools/tts.
+Yes!
+You got it!
+Super!
+Great thinking!
+Brilliant!
+Hooray!
+That's the one!
+Now you know it!
+Reach out and hold your answer!
+Let's go on an adventure!
+Look what grew!
+A shy Puff Cloud is here! Let's cheer it up!
+bright|Hooray! Puff Cloud is our friend now!
+Puff Cloud came back to play!
+bright|Puff Cloud had so much fun!
+A shy Bumble Bean is here! Let's cheer it up!
+bright|Hooray! Bumble Bean is our friend now!
+Bumble Bean came back to play!
+bright|Bumble Bean had so much fun!
+A shy Dewdrop Snail is here! Let's cheer it up!
+bright|Hooray! Dewdrop Snail is our friend now!
+Dewdrop Snail came back to play!
+bright|Dewdrop Snail had so much fun!
+A shy Puddle Hopper is here! Let's cheer it up!
+bright|Hooray! Puddle Hopper is our friend now!
+Puddle Hopper came back to play!
+bright|Puddle Hopper had so much fun!
+A shy Ripple Duckling is here! Let's cheer it up!
+bright|Hooray! Ripple Duckling is our friend now!
+Ripple Duckling came back to play!
+bright|Ripple Duckling had so much fun!
+A shy Pebble Pal is here! Let's cheer it up!
+bright|Hooray! Pebble Pal is our friend now!
+Pebble Pal came back to play!
+bright|Pebble Pal had so much fun!
+A shy Mushy Cap is here! Let's cheer it up!
+bright|Hooray! Mushy Cap is our friend now!
+Mushy Cap came back to play!
+bright|Mushy Cap had so much fun!
+A shy Glow Moth is here! Let's cheer it up!
+bright|Hooray! Glow Moth is our friend now!
+Glow Moth came back to play!
+bright|Glow Moth had so much fun!
+A shy Prickle Puff is here! Let's cheer it up!
+bright|Hooray! Prickle Puff is our friend now!
+Prickle Puff came back to play!
+bright|Prickle Puff had so much fun!
+A shy Crystal Kit is here! Let's cheer it up!
+bright|Hooray! Crystal Kit is our friend now!
+Crystal Kit came back to play!
+bright|Crystal Kit had so much fun!
+A shy Comet Pup is here! Let's cheer it up!
+bright|Hooray! Comet Pup is our friend now!
+Comet Pup came back to play!
+bright|Comet Pup had so much fun!
+A shy Bloom Sprite is here! Let's cheer it up!
+bright|Hooray! Bloom Sprite is our friend now!
+Bloom Sprite came back to play!
+bright|Bloom Sprite had so much fun!
+bright|Wow! Pip grew into a Sprout!
+bright|Wow! Pip grew into a Little Bud!
+bright|Wow! Pip grew into a Bloomer!
+bright|Wow! Pip grew into a Blossom!
+bright|Wow! Pip grew into a Grove Guardian!
+How many?
+Let's count together!
+2
+4
+3
+5
+1
+6
+7
+Find the square!
+A square has 4 sides, all the same!
+triangle
+square
+circle
+star
+Find the circle!
+A circle is round all the way!
+Find the triangle!
+A triangle has 3 sides!
+Find the oval!
+A oval is round like an egg!
+oval
+rectangle
+Find the rectangle!
+A rectangle has 2 long sides and 2 short!
+diamond
+hexagon
+Find the star!
+A star has 5 points!
+Find the diamond!
+A diamond stands on its corner!
+Find the hexagon!
+A hexagon has 6 sides!
+8
+9
+10
+Find the word box!
+Look at each letter of box!
+bag
+boy
+box
+fox
+Find the word fox!
+Look at each letter of fox!
+fog
+fix
+Find the word run!
+Look at each letter of run!
+ran
+run
+sun
+rug
+Find the word bus!
+Look at each letter of bus!
+but
+bus
+bud
+bun
+Find the word cat!
+Look at each letter of cat!
+cut
+hat
+cap
+cat
+Find the word log!
+Look at each letter of log!
+dog
+lot
+leg
+log
+Find the word dog!
+Look at each letter of dog!
+dot
+dig
+Find the word bat!
+Look at each letter of bat!
+bat
+bit
+Find the word fan!
+Look at each letter of fan!
+fan
+fin
+van
+fun
+Find the word bed!
+Look at each letter of bed!
+bed
+red
+bet
+Find the word pen!
+Look at each letter of pen!
+pen
+pin
+pet
+hen
+Find the word big!
+Look at each letter of big!
+pig
+big
+bug
+Find the word hat!
+Look at each letter of hat!
+ham
+hot
+Find the word top!
+Look at each letter of top!
+tip
+mop
+tap
+top
+Find the word map!
+Look at each letter of map!
+mat
+map
+Find the word red!
+Look at each letter of red!
+rid
+rod
+Find the word sit!
+Look at each letter of sit!
+sit
+sat
+hit
+six
+Find the word mug!
+Look at each letter of mug!
+mug
+hug
+Find the word cup!
+Look at each letter of cup!
+cup
+pup
+Find the word jam!
+Look at each letter of jam!
+jet
+ram
+jam
+Find the word sun!
+Look at each letter of sun!
+sum
+Find the word hen!
+Look at each letter of hen!
+men
+ten
+Find the word pig!
+Look at each letter of pig!
+peg
+Find the word net!
+Look at each letter of net!
+nut
+net
+Which is the most?
+Let's count each group!
+Which letter does red start with?
+Say it slowly: red!
+N
+S
+M
+R
+Which letter does fan start with?
+Say it slowly: fan!
+D
+C
+F
+J
+Which letter does top start with?
+Say it slowly: top!
+L
+T
+Which letter does sit start with?
+Say it slowly: sit!
+B
+Which letter does map start with?
+Say it slowly: map!
+Which letter does bus start with?
+Say it slowly: bus!
+H
+Which letter does big start with?
+Say it slowly: big!
+Which letter does sun start with?
+Say it slowly: sun!
+P
+Which letter does cup start with?
+Say it slowly: cup!
+Which letter does fox start with?
+Say it slowly: fox!
+Which letter does cat start with?
+Say it slowly: cat!
+Which letter does dog start with?
+Say it slowly: dog!
+Which letter does hen start with?
+Say it slowly: hen!
+Which letter does mug start with?
+Say it slowly: mug!
+Which letter does bed start with?
+Say it slowly: bed!
+Which letter does log start with?
+Say it slowly: log!
+Which letter does pig start with?
+Say it slowly: pig!
+Which letter does jam start with?
+Say it slowly: jam!
+Which letter does hat start with?
+Say it slowly: hat!
+Which letter does net start with?
+Say it slowly: net!
+Which letter does bat start with?
+Say it slowly: bat!
+Which letter does pen start with?
+Say it slowly: pen!
+Which letter does run start with?
+Say it slowly: run!
+Which letter does box start with?
+Say it slowly: box!
+What is 1 + 1?
+Let's count them all!
+What is 3 + 1?
+What is 4 + 1?
+What is 1 + 4?
+What is 2 + 1?
+What is 1 + 3?
+What is 1 + 2?
+What is 2 + 2?
+What is 2 + 3?
+What is 3 + 2?
+What is 2 − 1?
+Let's count the ones left!
+What is 3 − 2?
+What is 3 − 1?
+What is 4 − 3?
+What is 4 − 1?
+What is 4 − 2?
+What is 5 − 1?
+What is 5 − 3?
+What is 5 − 4?
+What is 5 − 2?
+What is 2 + 5?
+What is 5 + 1?
+What is 3 + 4?
+What is 1 + 5?
+What is 6 + 1?
+What is 4 + 2?
+What is 7 + 1?
+What is 2 + 6?
+What is 3 + 3?
+What is 4 + 3?
+What is 1 + 7?
+What is 5 + 2?
+What is 3 + 5?
+What is 1 + 6?
+What is 2 + 7?
+11
+What is 5 + 3?
+What is 8 + 1?
+What is 4 + 5?
+What is 8 + 2?
+12
+What is 7 + 2?
+What is 2 + 4?
+What is 5 + 4?
+What is 6 + 3?
+What is 4 + 4?
+What is 3 + 6?
+What is 6 + 2?
+What is 6 + 4?
+What is 1 + 9?
+What is 7 + 3?
+What is 2 + 8?
+What is 1 + 8?
+What is 9 + 1?
+What is 4 + 6?
+What is 5 + 5?
+What is 3 + 7?
+What is 7 − 2?
+What is 9 − 7?
+16
+What is 6 − 1?
+What is 7 − 4?
+What is 6 − 2?
+What is 8 − 3?
+What is 7 − 6?
+13
+What is 8 − 4?
+What is 6 − 5?
+What is 7 − 5?
+What is 9 − 1?
+What is 6 − 4?
+What is 7 − 3?
+What is 8 − 7?
+15
+What is 6 − 3?
+What is 8 − 2?
+What is 9 − 2?
+What is 9 − 8?
+17
+What is 8 − 5?
+What is 9 − 4?
+What is 10 − 2?
+What is 8 − 1?
+What is 8 − 6?
+14
+What is 9 − 6?
+What is 7 − 1?
+What is 10 − 5?
+What is 10 − 9?
+19
+What is 10 − 6?
+What is 9 − 3?
+What is 10 − 1?
+What is 10 − 7?
+What is 10 − 4?
+What is 9 − 5?
+What is 10 − 3?
+What is 10 − 8?
+18
+6 and what make 10?
+Count the empty spaces!
+5 and what make 10?
+4 and what make 10?
+3 and what make 10?
+1 and what make 10?
+7 and what make 10?
+9 and what make 10?
+8 and what make 10?
+2 and what make 10?
+Let's hop along the number line!
+20
+What is 3 + 9?
+22
+What is 8 + 8?
+26
+What is 10 + 6?
+What is 10 + 5?
+25
+What is 7 + 5?
+What is 12 + 2?
+24
+What is 8 + 5?
+23
+What is 12 + 6?
+28
+What is 10 + 4?
+What is 8 + 3?
+21
+What is 9 + 4?
+What is 5 + 7?
+What is 7 + 7?
+What is 9 + 5?
+What is 6 + 5?
+What is 10 + 7?
+27
+What is 6 + 9?
+What is 13 + 2?
+What is 9 + 3?
+What is 5 + 9?
+What is 11 + 5?
+What is 8 + 7?
+What is 6 + 8?
+What is 5 + 6?
+What is 6 + 7?
+What is 7 + 4?
+What is 4 + 8?
+What is 15 + 4?
+29
+What is 8 + 9?
+What is 11 + 8?
+What is 9 + 7?
+What is 10 + 2?
+What is 5 + 8?
+What is 12 + 3?
+What is 12 + 8?
+30
+What is 9 + 8?
+What is 6 + 6?
+What is 13 + 4?
+What is 14 + 4?
+What is 9 + 2?
+What is 11 + 7?
+What is 9 + 6?
+What is 8 + 4?
+What is 9 + 9?
+What is 7 + 6?
+What is 4 + 7?
+What is 4 + 9?
+What is 12 + 4?
+What is 7 + 9?
+What is 13 + 6?
+What is 8 + 6?
+What is 11 + 6?
+What is 7 + 8?
+What is 12 + 7?
+What is 11 + 3?
+What is 10 + 3?
+What is 11 + 9?
+What is 14 + 2?
+What is 3 + 8?
+What is 11 + 4?
+What is 13 + 3?
+What is 10 + 9?
+What is 13 + 7?
+What is 15 + 2?
+What is 11 + 2?
+What is 13 + 5?
+What is 12 + 5?
+What is 15 + 3?
+What is 14 + 6?
+What is 10 + 8?
+What is 14 + 5?
+What is 14 + 3?
+What is 15 + 5?
+Let's hop back along the number line!
+What is 11 − 4?
+What is 15 − 9?
+What is 11 − 9?
+What is 16 − 3?
+What is 11 − 7?
+What is 17 − 7?
+What is 17 − 8?
+What is 12 − 3?
+What is 11 − 3?
+What is 11 − 6?
+What is 13 − 9?
+What is 15 − 6?
+What is 11 − 8?
+What is 18 − 6?
+What is 17 − 4?
+What is 13 − 3?
+What is 12 − 4?
+What is 14 − 7?
+What is 13 − 2?
+What is 16 − 8?
+What is 15 − 2?
+What is 13 − 4?
+What is 14 − 5?
+What is 17 − 9?
+What is 13 − 5?
+What is 13 − 8?
+What is 14 − 3?
+What is 12 − 5?
+What is 11 − 2?
+What is 18 − 7?
+What is 14 − 2?
+What is 15 − 4?
+What is 17 − 6?
+What is 13 − 7?
+What is 12 − 8?
+What is 15 − 8?
+What is 18 − 5?
+What is 12 − 7?
+What is 14 − 9?
+What is 14 − 4?
+What is 19 − 5?
+What is 14 − 8?
+What is 18 − 4?
+What is 12 − 9?
+What is 17 − 5?
+What is 11 − 5?
+What is 15 − 3?
+What is 19 − 7?
+What is 15 − 7?
+What is 18 − 8?
+What is 16 − 7?
+What is 17 − 2?
+What is 18 − 9?
+What is 17 − 3?
+What is 12 − 6?
+What is 16 − 2?
+What is 16 − 9?
+What is 12 − 2?
+What is 14 − 6?
+What is 20 − 7?
+What is 13 − 6?
+What is 19 − 2?
+What is 19 − 6?
+What is 16 − 4?
+What is 16 − 6?
+What is 15 − 5?
+What is 18 − 3?
+What is 18 − 2?
+What is 20 − 8?
+What is 20 − 2?
+What is 19 − 8?
+What is 16 − 5?
+What is 19 − 9?
+What is 20 − 9?
+What is 20 − 3?
+What is 20 − 4?
+What is 19 − 3?
+What is 20 − 5?
+What is 19 − 4?
+What is 20 − 6?
+What number is this?
+Count the tens, then the ones!
+53
+45
+35
+41
+31
+51
+46
+65
+56
+66
+39
+93
+49
+68
+58
+78
+86
+81
+63
+37
+83
+73
+40
+36
+62
+55
+54
+48
+38
+70
+50
+61
+60
+97
+77
+87
+105
+59
+95
+85
+42
+32
+33
+64
+74
+94
+84
+34
+44
+57
+47
+43
+82
+69
+76
+67
+52
+80
+71
+91
+72
+92
+96
+79
+103
+102
+75
+90
+106
+88
+98
+108
+89
+101
+100
+99
+109
+104
+107

@@ -1,0 +1,9 @@
+{
+  "id": "francci-redux",
+  "title": "Francci",
+  "subtitle": "1-2 players  -  dance to the music on stage",
+  "version": "0.1.0",
+  "protocol": 1,
+  "max_players": 2,
+  "zones": true
+}

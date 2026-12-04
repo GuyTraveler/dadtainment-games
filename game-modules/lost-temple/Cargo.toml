@@ -1,0 +1,13 @@
+[package]
+name = "lost-temple"
+version = "0.1.0"
+edition = "2024"
+description = "Lost Temple as a DadTainment game module"
+license = "Apache-2.0"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+# The SDK from the DadTainment checkout beside this one (see README).
+dadtainment-sdk = { path = "../../../dadtainment/crates/dadtainment-sdk" }

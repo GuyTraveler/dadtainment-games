@@ -1,0 +1,9 @@
+{
+  "id": "holiday-cheer",
+  "title": "Holiday Cheer",
+  "subtitle": "1-2 players  -  snowballs, sledding, tree and snowman",
+  "version": "0.1.0",
+  "protocol": 1,
+  "max_players": 2,
+  "zones": true
+}

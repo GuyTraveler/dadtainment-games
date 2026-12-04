@@ -1,0 +1,20 @@
+# Leisure Lounge's spoken lines (lib.rs, pong.rs: Pops::speak), for DadTainment's tools/tts.
+# Sparing: only these moments, at least 22 s apart, never the same line twice running;
+# strikes: the three lines in turn, at most two a game.
+bright|Strike! Wow!
+bright|Another strike! Amazing!
+bright|Strike! What a roll!
+bright|A spare! Nice!
+guide|What a game! Great bowling!
+bright|What a rally! Keep it going!
+guide|Great match! Well played!
+# Hoops (hoops.rs): the first baskets, the Glow Net, the end.
+bright|Swish! Nice shot!
+bright|Glow net! Every basket counts double!
+bright|Last thirty seconds! The glow net is on!
+guide|What a game! Great shooting!
+# Mini Golf (golf.rs): the first ball in a cup, a loop ride, a helping roll, the end.
+bright|In the cup! A star!
+bright|Loop the loop!
+bright|Here comes a helping roll!
+guide|What a round! Great putting!

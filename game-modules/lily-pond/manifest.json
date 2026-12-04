@@ -1,0 +1,9 @@
+{
+  "id": "lily-pond",
+  "title": "Lily Hop",
+  "subtitle": "1-2 players  -  hop your frog home across the pond",
+  "version": "0.1.0",
+  "protocol": 1,
+  "max_players": 2,
+  "zones": true
+}

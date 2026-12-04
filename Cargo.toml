@@ -1,0 +1,13 @@
+# DadTainment Games: the game modules for DadTainment (each builds to a
+# WebAssembly .dadgame package). The SDK crates come from the DadTainment
+# checkout beside this one (../dadtainment), so an SDK change
+# and the games using it build together.
+[workspace]
+resolver = "3"
+members = ["game-modules/play-place", "game-modules/kitchen", "game-modules/game-room", "game-modules/pet-pals", "game-modules/splat-squad", "game-modules/neon-knockout", "game-modules/skybound", "game-modules/lost-temple", "game-modules/mech-city", "game-modules/lily-pond", "game-modules/sky-show", "game-modules/zombie-party", "game-modules/number-garden", "game-modules/holiday-cheer", "game-modules/francci-redux", "game-modules/climb", "game-modules/happy-camper"]
+
+# The same release settings as DadTainment's workspace (where these
+# modules were built before the split).
+[profile.release]
+lto = "thin"
+codegen-units = 1

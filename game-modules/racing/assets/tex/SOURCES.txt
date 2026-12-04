@@ -1,0 +1,4 @@
+All textures here are CC0 1.0 from Poly Haven (https://polyhaven.com/license),
+downloaded 2026-11-28 at 1k and resized to 512 px for the phones:
+asphalt_02 (colour, normal), asphalt_04, concrete_wall_008, aerial_grass_rock,
+gravel_floor_02, forrest_ground_01.

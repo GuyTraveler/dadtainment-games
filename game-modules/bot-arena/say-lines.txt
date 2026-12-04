@@ -1,0 +1,31 @@
+# Steel Showdown's spoken lines (lib.rs), for DadTainment's tools/tts.
+# Instructions in the guide's voice; cheers and calls in the bright one.
+Arms out wide to SPIN UP!
+Scoop up to FLIP!
+Both hands up, then SLAM!
+March in to RAM!
+Hug to GRAB!
+Squat down to brace!
+March in place to drive!
+Turn your body to steer!
+Try your machine's own move!
+bright|Bout one!
+bright|Bout two!
+bright|Final bout!
+bright|What a bout!
+bright|Repair time!
+bright|Champion drivers!
+bright|Big slam!
+bright|Sparks fly!
+bright|Huge flip!
+bright|Big push!
+bright|Great grab!
+bright|Nice block!
+bright|Over it goes!
+bright|Champion driver!
+bright|Together!
+bright|Tag team!
+bright|Powered down!
+bright|Here comes Big Iron!
+bright|Big Iron is down!
+bright|Champion team!

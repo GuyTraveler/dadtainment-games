@@ -1,0 +1,59 @@
+Francci's music: public-domain recordings from Wikimedia Commons, excerpted and
+loudness-matched by tools/assetgen's prepare_music. The compositions and the
+recordings are all in the public domain.
+
+Grieg: In the Hall of the Mountain King  (music_mountain_king.ogg)
+  Source: https://commons.wikimedia.org/wiki/File:Musopen_-_In_the_Hall_Of_The_Mountain_King.ogg
+  Licence: Public domain
+  Performer/credit: Czech National Symphony Orchestra as the Musopen Symphony Orchestra, Musopen Kickstarter project (2012); released to the public domain (PD-author)
+  Notes: This work comes from the non profit U.S. organization Musopen where it is available at the following link: https://musopen.org/music/777-peer-gynt-suite-no-1-op-46/#recordings The Musopen website requ
+  Excerpt: 0-end s
+
+Strauss I: Radetzky March  (music_radetzky.ogg)
+  Source: https://commons.wikimedia.org/wiki/File:Radetzky_March.ogg
+  Licence: Public domain
+  Performer/credit: "The President's Own" United States Marine Band, Col. John R. Bourgeois; Sound Off! (1992), track 15, band version (no arranger credited); US government work
+  Notes: YouTube: STRAUSS Radetzky March - "The President's Own" U.S. Marine Band – View/save archived versions on archive.org https://www.marineband.marines.mil/Portals/175/Docs/Audio/Educational_Series/sound
+  Excerpt: 0-end s
+
+Offenbach: Can-Can (Galop Infernal)  (music_can_can.ogg)
+  Source: https://commons.wikimedia.org/wiki/File:Offenbach_-_Orph%C3%A9e_aux_Enfers_(cancan)_trascrizione_per_pianoforte_a_quattro_mani.ogg
+  Licence: Public domain
+  Performer/credit: Piano four hands, rendered by the Commons user Pracchia-78 on a Gigasampler piano (Yamaha CF3 samples), released by them into the public domain (PD-self)
+  Notes: Own work
+  Excerpt: 0-end s
+
+Brahms: Hungarian Dance No. 1  (music_hungarian_dance.ogg)
+  Source: https://commons.wikimedia.org/wiki/File:Hungarian_Dance_No._1_Brahms_US_Air_Force_Bands.ogg
+  Licence: Public domain
+  Performer/credit: Strolling Strings of the United States Air Force Band, William Slusser; arrangement by Charles Granovsky; On Wings of Song (1989), track 8; US government work, from the Air Force Band's public-domain music page
+  Notes: https://www.music.af.mil/Multimedia/Music/Public-Domain-Music/
+  Excerpt: 0-end s
+
+Mozart: Serenade No. 10 "Gran Partita", Finale  (music_gran_partita.ogg)
+  Source: https://commons.wikimedia.org/wiki/File:Mozart%27s_Serenade_No._10_%22Grand_Partita%22_-_VII._Finale._Molto_Allegro_-_United_States_Marine_Band.mp3
+  Licence: Public domain
+  Performer/credit: "The President's Own" United States Marine Band; broadcast 2021-05-20 from the Rachel M. Schlesinger Concert Hall, Alexandria, Virginia (2021 Virtual Showcase); US government work
+  Notes: https://www.youtube.com/playlist?list=PLA7no0L9zTk6Ji2wtly8JU2MXBDZllZvo
+  Excerpt: 0-160 s
+
+Sousa: The Stars and Stripes Forever  (music_stars_stripes.ogg)
+  Source: https://commons.wikimedia.org/wiki/File:Sousa%27s_%22The_Stars_and_Stripes_Forever%22_-_United_States_Marine_Band_(2017).mp3
+  Licence: Public domain
+  Performer/credit: "The President's Own" United States Marine Band, Lt. Col. Jason K. Fettig; The Complete Marches of John Philip Sousa, Vol. 3 (2017), track 53; US government work
+  Notes: https://www.marineband.marines.mil/Audio-Resources/The-Complete-Marches-of-John-Philip-Sousa/
+  Excerpt: 0-170 s
+
+Beethoven: Symphony No. 5, Allegro con brio  (music_beethoven5.ogg)
+  Source: https://commons.wikimedia.org/wiki/File:Ludwig_van_Beethoven_-_symphony_no._5_in_c_minor,_op._67_-_i._allegro_con_brio.ogg
+  Licence: Public domain
+  Performer/credit: Skidmore College Orchestra, via Musopen; released to the public domain by the orchestra (PD-author)
+  Notes: This work comes from the non profit U.S. organization Musopen where it is available at the following link: http://www.musopen.com/view.php?type=composer&amp;id=23 The Musopen website requires all uplo
+  Excerpt: 0-150 s
+
+Rossini: William Tell Overture, Finale  (music_william_tell.ogg)
+  Source: https://commons.wikimedia.org/wiki/File:Gioachino_Rossini,_William_Tell_Overture_(military_band_version,_2000).ogg
+  Licence: Public domain
+  Performer/credit: United States Marine Band, Col. Timothy W. Foley; transcription by Wenzel Sedlak (1776-1851); Grand Scenes (2000); US government work
+  Notes: https://web.archive.org/web/1/www.marineband.usmc.mil/downloads/audio/overture_to_william_tell.mp3.
+  Excerpt: 477-end s

@@ -1,0 +1,9 @@
+{
+  "id": "bot-arena",
+  "title": "Steel Showdown",
+  "subtitle": "1-2 players  -  drive a combat machine in the steel pit",
+  "version": "0.1.0",
+  "protocol": 1,
+  "max_players": 2,
+  "zones": true
+}

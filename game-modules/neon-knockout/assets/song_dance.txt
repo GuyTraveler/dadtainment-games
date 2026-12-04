@@ -1,0 +1,28 @@
+# Beat Dojo's dance song: made by tools/assetgen/src/bin/neon_knockout_sounds.rs
+# (the stems are rendered from it; the game reads it).
+bpm 124
+section intro 4 Am F C G
+section verse 8 Am F C G
+section call 8 Am F
+section build 4 F G
+section drop 8 Am F C G
+section break 4 F C
+section call 8 Am F
+section build 4 F G
+section finale 8 Am F C G
+section end 2 Am
+call 0:2 1:3 2:4
+call 0:4 1:5 2:3 3:2
+call 0:2 1:4 2:0
+call 0:3 1:2 2:4 3:5
+chord C 0 4 7
+chord Dm 2 5 9
+chord Em 4 7 11
+chord F 5 9 0
+chord G 7 11 2
+chord Am 9 0 4
+voice marimba 60
+voice trumpet 58
+voice bass 36
+voice lead 62
+voice laser 60

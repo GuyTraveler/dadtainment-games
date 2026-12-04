@@ -1,0 +1,9 @@
+{
+  "id": "game-room",
+  "title": "Leisure Lounge",
+  "subtitle": "1-2 players  -  bowling, table tennis, hoops, mini golf",
+  "version": "0.7.0",
+  "protocol": 1,
+  "max_players": 2,
+  "zones": 2
+}

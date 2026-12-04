@@ -1,0 +1,18 @@
+[package]
+name = "neon-knockout"
+version = "0.4.0"
+edition = "2024"
+description = "Beat Dojo (package id neon-knockout) as a DadTainment game module"
+license = "Apache-2.0"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+# The SDK from the DadTainment checkout beside this one (see README).
+dadtainment-sdk = { path = "../../../dadtainment/crates/dadtainment-sdk" }
+
+[dev-dependencies]
+# Tests check the game's WGSL against the engine's API stub, as the engine
+# does before drawing (dadtainment src/scene3d/material.rs).
+naga = { version = "23", features = ["wgsl-in"] }

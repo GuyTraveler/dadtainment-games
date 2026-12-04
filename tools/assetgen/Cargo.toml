@@ -1,0 +1,44 @@
+# The games' asset generators (sound effects, music loops, HUD glyphs and
+# the bundled public-domain music), in Rust. Its own workspace so the games'
+# `cargo test --workspace` never builds it. See README.md here.
+[package]
+name = "assetgen"
+version = "0.1.0"
+edition = "2024"
+publish = false
+license = "Apache-2.0"
+
+[workspace]
+
+[features]
+default = []
+# prepare_music: downloads from Wikimedia Commons and decodes MP3.
+music = ["dep:ureq", "dep:sha1", "dep:serde_json", "dep:nanomp3"]
+# barlow_glyphs: rasterises a TrueType font to PNGs.
+fonts = ["dep:ab_glyph", "dep:png"]
+
+[dependencies]
+rustfft = "6.2"
+# Ogg Vorbis encoding: aoTuV ported to pure Rust (BSD-3-Clause).
+vorbis-enc = "0.1.1"
+# Ogg Vorbis decoding, pure Rust (MIT OR Apache-2.0).
+lewton = "0.10.2"
+ureq = { version = "2.12", optional = true }
+sha1 = { version = "0.10", optional = true }
+serde_json = { version = "1", optional = true }
+# MP3 decoding: minimp3 ported to pure Rust (MIT OR Apache-2.0); without its
+# `wide` SIMD feature it has no dependencies.
+nanomp3 = { version = "0.2.0", default-features = false, features = ["std"], optional = true }
+ab_glyph = { version = "0.2", optional = true }
+png = { version = "0.17", optional = true }
+
+[[bin]]
+name = "prepare_music"
+required-features = ["music"]
+
+[[bin]]
+name = "barlow_glyphs"
+required-features = ["fonts"]
+
+[profile.release]
+opt-level = 3

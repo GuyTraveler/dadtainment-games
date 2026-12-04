@@ -1,0 +1,13 @@
+[package]
+name = "play-place"
+version = "0.1.0"
+edition = "2024"
+description = "Activity Land as a DadTainment game module: balloons, ball pit, bubbles and a bounce house"
+license = "Apache-2.0"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+# The SDK from the DadTainment checkout beside this one (see README).
+dadtainment-sdk = { path = "../../../dadtainment/crates/dadtainment-sdk" }

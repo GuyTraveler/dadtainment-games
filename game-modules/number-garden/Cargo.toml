@@ -1,0 +1,13 @@
+[package]
+name = "number-garden"
+version = "0.1.0"
+edition = "2024"
+description = "Number Garden as a DadTainment game module: adaptive maths, K to grade 6"
+license = "Apache-2.0"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+# The SDK from the DadTainment checkout beside this one (see README).
+dadtainment-sdk = { path = "../../../dadtainment/crates/dadtainment-sdk" }

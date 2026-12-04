@@ -1,0 +1,10 @@
+{
+  "id": "racing",
+  "crate": "racing",
+  "title": "Slipstream",
+  "subtitle": "1-2 players  -  race karts against three challengers",
+  "version": "0.1.0",
+  "protocol": 1,
+  "max_players": 2,
+  "zones": true
+}

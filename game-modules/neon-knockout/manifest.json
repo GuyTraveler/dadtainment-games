@@ -1,0 +1,9 @@
+{
+  "id": "neon-knockout",
+  "title": "Beat Dojo",
+  "subtitle": "1-2 players  -  be the band: pick a song, play the pads",
+  "version": "0.4.0",
+  "protocol": 1,
+  "max_players": 2,
+  "zones": true
+}

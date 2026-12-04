@@ -1,0 +1,9 @@
+{
+  "id": "zombie-party",
+  "title": "Phantasma",
+  "subtitle": "1-2 players  -  wake up sleepy monsters for a party",
+  "version": "0.2.0",
+  "protocol": 1,
+  "max_players": 2,
+  "zones": true
+}

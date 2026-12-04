@@ -1,0 +1,10 @@
+{
+  "id": "happy-camper",
+  "crate": "happy-camper",
+  "title": "Happy Camper",
+  "subtitle": "1-2 players  -  canoe, chop wood, toast marshmallows",
+  "version": "0.1.0",
+  "protocol": 1,
+  "max_players": 2,
+  "zones": true
+}

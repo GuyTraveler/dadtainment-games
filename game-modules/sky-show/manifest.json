@@ -1,0 +1,9 @@
+{
+  "id": "sky-show",
+  "title": "Sky Show",
+  "subtitle": "1-2 players  -  paint the night sky with fireworks",
+  "version": "0.1.0",
+  "protocol": 1,
+  "max_players": 2,
+  "zones": true
+}

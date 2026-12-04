@@ -1,0 +1,43 @@
+# Rust
+/target
+**/target
+target-check/
+target-*/
+
+# Built packages (made by pack.sh into the engine checkout's bundled/games)
+*.dadgame
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Tool caches (e.g. prepare_music's --cache)
+.cache/
+
+# Recordings and other personal data
+recordings/
+
+# Android and signing material (not built here, but never committed)
+*.apk
+*.aab
+*.idsig
+*.jks
+*.keystore
+local.properties
+
+# Native and Qualcomm binaries
+*.so
+*.so.*
+*.dll
+libQnn*
+
+# Logs, editors, OS files
+*.log
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

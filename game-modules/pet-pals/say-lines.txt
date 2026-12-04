@@ -1,0 +1,26 @@
+# Pet Pals' spoken lines (paradise::sim::all_spoken), for DadTainment's tools/tts.
+Welcome to Pet Paradise! March on the spot to walk, and turn your body to steer.
+Say hello to every animal, find the hidden bunny, and make a pet parade!
+bright|Hello, Biscuit!
+bright|Hello, Pepper!
+bright|Hello, Clover!
+bright|Hello, Peanut!
+bright|Hello, Sunny!
+bright|Hello, little bunnies!
+bright|Hello, little ducklings!
+Pepper is up in the tree! Raise both arms up high to help her down.
+bright|Hooray, Pepper is down! She loves you!
+Someone is hiding in the burrow! Hold out a treat.
+bright|You found Clover and her babies!
+A nest of baby ducklings! Scoop up some peas for them.
+The ducklings are off for a swim with Sunny!
+Biscuit wants to play tug! Hold the rope with both hands and tug side to side.
+bright|What a great game of tug! Biscuit loves it!
+bright|A pet parade! Your friends love following you!
+bright|You said hello to every animal!
+The sun is setting. Time for a picnic with all your friends!
+bright|What a perfect day in Pet Paradise!
+Someone is meowing by the big tree.
+Listen... little peeps by the pond!
+There's a burrow over the bridge.
+Walk over to an animal and say hello!

@@ -1,0 +1,9 @@
+{
+  "id": "play-place",
+  "title": "Activity Land",
+  "subtitle": "1-2 players  -  balloons, ball pit, bubbles, bounce",
+  "version": "0.5.0",
+  "protocol": 1,
+  "max_players": 2,
+  "zones": true
+}

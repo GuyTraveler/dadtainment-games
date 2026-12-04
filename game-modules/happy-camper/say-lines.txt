@@ -1,0 +1,25 @@
+# Happy Camper's spoken lines (lib.rs spoken()), for DadTainment's tools/tts.
+# One per row: the guide's voice, or bright|text for the brighter one.
+Paddle down one side, then the other. Turn your body to follow your line round the rocks!
+Let's chop wood! Hands up high, then swing down.
+Paddle together!
+Here comes the waterfall!
+Home to camp!
+Feed it gently.
+Now strike the rod, down low, for sparks!
+Marshmallows! Hold your stick low, and turn it.
+A bit toasty! Turn it.
+bright|What a ride!
+bright|What a trip!
+bright|The tinder's caught!
+bright|The fire's going!
+bright|Golden brown!
+bright|Cosy campfire!
+Cast it out! Hand up by your head, then throw forward.
+Let's go! March to walk.
+It's a big one! Reel together!
+Binoculars up!
+bright|A bite!
+bright|What a catch!
+bright|Look at that view!
+bright|What a view!

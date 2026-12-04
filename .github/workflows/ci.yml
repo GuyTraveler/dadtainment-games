@@ -1,0 +1,88 @@
+# Checks every push to main and every pull request on Linux: formatting,
+# clippy and every game's tests (native), then builds each game for
+# wasm32-unknown-unknown and packs the .dadgame packages exactly as
+# pack.sh does, using the engine checked out beside this repository.
+#
+# The games build against the SDK in the dadtainment repository (path
+# dependencies), so CI checks out both side by side, as the README asks.
+# Engine-side checks and the Android build are not run here.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  CARGO_TERM_COLOR: always
+  CARGO_INCREMENTAL: 0
+  CARGO_PROFILE_DEV_DEBUG: 0
+  CARGO_PROFILE_TEST_DEBUG: 0
+
+jobs:
+  games:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: dadtainment-games
+      - name: Check out the engine and SDK beside it
+        uses: actions/checkout@v4
+        with:
+          repository: GuyTraveler/dadtainment
+          path: dadtainment
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: wasm32-unknown-unknown
+          components: rustfmt, clippy
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: |
+            dadtainment-games
+            dadtainment-games/game-modules/bot-arena
+            dadtainment-games/game-modules/racing
+
+      - name: Format
+        working-directory: dadtainment-games
+        run: |
+          cargo fmt --all --check
+          cargo fmt --all --check --manifest-path game-modules/bot-arena/Cargo.toml
+          cargo fmt --all --check --manifest-path game-modules/racing/Cargo.toml
+
+      - name: Clippy
+        working-directory: dadtainment-games
+        run: |
+          cargo clippy --locked --workspace --all-targets
+          cargo clippy --locked --all-targets --manifest-path game-modules/bot-arena/Cargo.toml
+          cargo clippy --locked --all-targets --manifest-path game-modules/racing/Cargo.toml
+
+      - name: Tests
+        working-directory: dadtainment-games
+        run: |
+          cargo test --locked --workspace
+          cargo test --locked --manifest-path game-modules/bot-arena/Cargo.toml
+          cargo test --locked --manifest-path game-modules/racing/Cargo.toml
+
+      - name: Build the WebAssembly modules
+        working-directory: dadtainment-games
+        run: |
+          cargo build --locked --workspace --release --target wasm32-unknown-unknown
+          cargo build --locked --release --target wasm32-unknown-unknown --manifest-path game-modules/bot-arena/Cargo.toml
+          cargo build --locked --release --target wasm32-unknown-unknown --manifest-path game-modules/racing/Cargo.toml
+
+      - name: Pack the game packages
+        working-directory: dadtainment-games
+        run: bash pack.sh
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: game-packages
+          path: dadtainment/bundled/games/*.dadgame
+          retention-days: 7
